@@ -1,4 +1,5 @@
 import React from 'react';
+import { ParanaOnlineGuide } from '../components/ParanaOnlineGuide';
 import { LocalCoverage } from '../components/LocalCoverage';
 import { MapPin, ExternalLink, MessageCircle, Clock, Phone, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
@@ -108,6 +109,7 @@ export function LocationPage() {
             </div>
           </div>
 
+          <ParanaOnlineGuide />
           <LocalCoverage />
         </div>
       </section>
