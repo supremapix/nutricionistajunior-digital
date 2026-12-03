@@ -2,6 +2,11 @@ import { PARANA_ONLINE_MUNICIPALITIES } from '../data/paranaOnlineMunicipalities
 
 export function ParanaOnlineGuide() {
   const regional = PARANA_ONLINE_MUNICIPALITIES.filter(city => !city.route);
+  const byLetter = [...regional].sort((a, b) => a.name.localeCompare(b.name, 'pt-BR')).reduce<Record<string, typeof regional>>((groups, city) => {
+    const initial = city.name.normalize('NFD').charAt(0).toUpperCase();
+    (groups[initial] ??= []).push(city);
+    return groups;
+  }, {});
   return (
     <section id="consulta-online-no-parana" aria-labelledby="parana-online-title" className="scroll-mt-28 bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-3xl space-y-5">
       <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">Guia regional · Paraná</p>
@@ -23,9 +28,14 @@ export function ParanaOnlineGuide() {
       </ol>
       <details className="rounded-xl border border-slate-800 p-4">
         <summary className="cursor-pointer font-bold text-emerald-400">Municípios do Paraná reunidos neste guia ({regional.length})</summary>
-        <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 text-sm text-slate-300">
-          {regional.map(city => <li key={city.id} data-ibge={city.id}>{city.name}</li>)}
-        </ul>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {Object.entries(byLetter).map(([initial, cities]) => (
+            <section key={initial} aria-label={`Municípios com a letra ${initial}`} className="rounded-lg border border-slate-800 p-3">
+              <h3 className="font-bold text-white">{initial}</h3>
+              <ul className="mt-2 space-y-1 text-sm text-slate-300">{cities.map(city => <li key={city.id} data-ibge={city.id}>{city.name}</li>)}</ul>
+            </section>
+          ))}
+        </div>
       </details>
       <p className="text-sm text-slate-300"><a href="/acompanhamento-nutricional" className="font-semibold text-emerald-400 underline">Compare a consulta online e presencial</a> ou <a href="/contato" className="font-semibold text-emerald-400 underline">tire dúvidas com Junior antes de agendar</a>.</p>
       <p className="text-xs text-slate-400">Nomes e códigos municipais conferidos na <a className="underline" href="https://servicodados.ibge.gov.br/api/v1/localidades/municipios">API de Localidades do IBGE</a>. Os guias individuais da região metropolitana continuam disponíveis na lista de cidades desta página.</p>
