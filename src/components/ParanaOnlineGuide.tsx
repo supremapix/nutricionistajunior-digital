@@ -28,9 +28,10 @@ export function ParanaOnlineGuide() {
       </ol>
       <details className="rounded-xl border border-slate-800 p-4">
         <summary className="cursor-pointer font-bold text-emerald-400">Municípios do Paraná reunidos neste guia ({regional.length})</summary>
+        <nav aria-label="Ir para a inicial do município" className="mt-4 flex flex-wrap gap-2">{Object.keys(byLetter).map(initial => <a key={initial} href={"#parana-inicial-" + initial} aria-label={"Municípios com a letra " + initial} className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-slate-700 font-semibold text-emerald-400 hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">{initial}</a>)}</nav>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {Object.entries(byLetter).map(([initial, cities]) => (
-            <section key={initial} aria-label={`Municípios com a letra ${initial}`} className="rounded-lg border border-slate-800 p-3">
+            <section key={initial} id={"parana-inicial-" + initial} aria-label={`Municípios com a letra ${initial}`} className="scroll-mt-28 rounded-lg border border-slate-800 p-3">
               <h3 className="font-bold text-white">{initial}</h3>
               <ul className="mt-2 space-y-1 text-sm text-slate-300">{cities.map(city => <li key={city.id} data-ibge={city.id}>{city.name}</li>)}</ul>
             </section>
