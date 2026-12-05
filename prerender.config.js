@@ -7,7 +7,7 @@ export const PRERENDER_ROUTES = [
   {
     path: '/',
     title: 'Nutricionista Junior Coelho | Emagrecimento, Performance e Qualidade de Vida em Curitiba',
-    description: 'Acompanhamento nutricional individualizado com Junior Coelho (CRN 8-13752) para emagrecimento, reeducação alimentar, ganho de massa muscular, performance esportiva e qualidade de vida.',
+    description: 'Acompanhamento nutricional individualizado com Junior Coelho (CRN 8-13752) para emagrecimento, reeducação alimentar, ganho de massa muscular, performance esportiva e qualidade de vida. Atendimento online para todo o Brasil e presencial em Curitiba.',
     canonical: 'https://www.nutricionistajunior.digital/'
   },
   {
@@ -36,8 +36,8 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: '/atendimento',
-    title: 'Locais de Atendimento Nutricional em Curitiba | Junior Coelho',
-    description: 'Atendimento presencial na região de Curitiba/PR e modalidade online com suporte via WhatsApp para todo o Brasil.',
+    title: 'Atendimento Nutricional Online em Todo o Brasil e Presencial em Curitiba | Junior Coelho',
+    description: 'Atendimento nutricional online para todo o Brasil e presencial em Curitiba com Junior Coelho (CRN 8-13752). Consulte as modalidades, confirme o endereço e agende pelo WhatsApp.',
     canonical: 'https://www.nutricionistajunior.digital/atendimento'
   },
   {

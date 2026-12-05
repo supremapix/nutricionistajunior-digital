@@ -28,6 +28,29 @@ interface HomePageProps {
   onNavigate: (path: string) => void;
 }
 
+const HOME_FAQ = [
+  {
+    question: 'A consulta pode ser online?',
+    answer: 'Sim. A consulta online por videochamada atende todo o Brasil. O atendimento presencial é em Curitiba. A disponibilidade e a adequação da modalidade são confirmadas com Junior antes de agendar, pelo WhatsApp (41) 99789-9045.'
+  },
+  {
+    question: 'Preciso morar em Curitiba para ser atendido?',
+    answer: 'Não. Quem mora fora de Curitiba pode fazer o acompanhamento online, de qualquer cidade do Brasil. O atendimento presencial acontece em Curitiba, no bairro Xaxim.'
+  },
+  {
+    question: 'Como funciona a primeira consulta?',
+    answer: 'Na primeira conversa, Junior conhece sua rotina, preferências, objetivos e dificuldades. A partir dessa avaliação, apresenta o plano alimentar individualizado e combina os retornos. O passo a passo completo está na página Como Funciona.'
+  },
+  {
+    question: 'Quanto tempo dura o acompanhamento?',
+    answer: 'O acompanhamento é contínuo: depois da primeira consulta, os retornos são combinados conforme a necessidade e a evolução de cada pessoa. Não há um prazo fixo nem promessa de resultado em um período determinado.'
+  },
+  {
+    question: 'Como agendo uma consulta?',
+    answer: 'Pelo WhatsApp (41) 99789-9045, de segunda a sexta-feira, das 07:00 às 09:30 e das 15:00 às 18:00. Você também pode usar a página de contato do site.'
+  }
+];
+
 export function HomePage({ onNavigate }: HomePageProps) {
   const handleNav = (path: string) => {
     onNavigate(path);
@@ -36,9 +59,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
   return (
     <>
       <SeoHead 
-        title="Nutricionista Junior Coelho | Emagrecimento, Performance e Qualidade de Vida"
-        description="Acompanhamento nutricional com Junior Coelho para emagrecimento, reeducação alimentar, ganho de massa, performance e qualidade de vida."
+        title="Nutricionista Junior Coelho | Emagrecimento, Performance e Qualidade de Vida em Curitiba"
+        description="Acompanhamento nutricional com Junior Coelho para emagrecimento, reeducação alimentar, ganho de massa, performance e qualidade de vida. Atendimento online para todo o Brasil e presencial em Curitiba."
         path="/"
+        faqItems={HOME_FAQ}
       />
 
       {/* 1. HERO SECTION MINIMALISTA & ULTRA LIMPO */}
@@ -59,7 +83,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
             {/* SUBHEADLINE ELEGANTE E LIMPA */}
             <p className="text-lg sm:text-xl text-slate-100 leading-relaxed font-normal max-w-2xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)]">
-              Acompanhamento nutricional individualizado desenhado para transformar sua saúde, composição corporal e rendimento sem abrir mão da sua rotina.
+              Acompanhamento nutricional individualizado desenhado para transformar sua saúde, composição corporal e rendimento sem abrir mão da sua rotina. Atendimento online para todo o Brasil e presencial em Curitiba.
             </p>
 
             {/* BOTÕES DE AÇÃO REFINADOS EM LINHA ÚNICA COM SUBTEXTO DISCRETO E ELEGANTE */}
@@ -435,6 +459,26 @@ export function HomePage({ onNavigate }: HomePageProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AioEntityBlock />
       </div>
+
+      {/* 6b. PERGUNTAS FREQUENTES — ATENDIMENTO E MODALIDADES */}
+      <section className="py-20 bg-slate-950 border-t border-slate-800/80">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div>
+            <span className="text-emerald-400 text-xs font-bold uppercase tracking-wider">Dúvidas frequentes</span>
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-white mt-2">
+              Perguntas frequentes sobre o atendimento
+            </h2>
+          </div>
+          <div className="space-y-5">
+            {HOME_FAQ.map((item) => (
+              <div key={item.question} className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
+                <h3 className="font-bold text-emerald-300">{item.question}</h3>
+                <p className="text-sm sm:text-base text-slate-300 leading-relaxed">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 7. HUB SEMÂNTICO DE CONTEÚDOS / BLOG */}
       <section className="py-20 bg-slate-950 border-t border-slate-800">

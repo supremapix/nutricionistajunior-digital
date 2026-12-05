@@ -44,7 +44,15 @@ for (const route of [...routes, '/404']) {
   console.log(`Rendered ${route}`);
 }
 // Keep sitemap synchronized with actual canonical pages, without invented update dates.
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(route => `  <url><loc>${origin}${route}</loc></url>`).join('\n')}\n</urlset>\n`;
+// LASTMOD is set only for routes with a real content edit, dated by that edit (2026-12-05).
+const LASTMOD = {
+  '/': '2026-12-05',
+  '/atendimento': '2026-12-05',
+  '/nutricionista-online-em-florianopolis': '2026-12-05',
+  '/nutricionista-online-em-joinville': '2026-12-05',
+  '/nutricionista-online-em-blumenau': '2026-12-05',
+};
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(route => `  <url><loc>${origin}${route}</loc>${LASTMOD[route] ? `<lastmod>${LASTMOD[route]}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap);
 fs.writeFileSync('public/sitemap.xml', sitemap);
 console.log(`${routes.length} indexable routes and one noindex 404 rendered with full body content.`);

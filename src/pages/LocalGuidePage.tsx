@@ -28,7 +28,7 @@ export function LocalGuidePage({ guide }: { guide: LocalGuide }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative z-10">
         {breadcrumbs && <nav aria-label="Trilha de navegação"><ol className="flex flex-wrap gap-2 text-sm text-emerald-300">{breadcrumbs.map((item,index) => <li key={item.path}>{index > 0 && <span aria-hidden="true"> / </span>}{index === breadcrumbs.length - 1 ? <span aria-current="page">{item.name}</span> : <a className="underline" href={item.path}>{item.name}</a>}</li>)}</ol></nav>}
         <a href="/atendimento" className="text-sm text-emerald-300 underline">Ver todas as regiões e modalidades</a>
-        <p className="text-xs uppercase tracking-wider font-bold text-emerald-400">{kindLabel} · {guide.municipality}/PR</p>
+        <p className="text-xs uppercase tracking-wider font-bold text-emerald-400">{kindLabel} · {guide.municipality}/{guide.state ?? 'PR'}</p>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">Nutricionista online para quem está em {placeTitle}</h1>
         <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">Conheça possibilidades de apoio nutricional à distância e prepare uma conversa que faça sentido para sua rotina. A adequação da consulta online e a disponibilidade devem ser confirmadas com Junior.</p>
       </div>

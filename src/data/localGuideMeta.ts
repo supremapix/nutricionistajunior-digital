@@ -835,5 +835,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-sao-jose-dos-pinhais",
     "source": null,
     "geographyNote": "Guia municipal de consulta online; não comprova consultório nem valida automaticamente subdivisões."
+  },
+  {
+    "name": "Florianópolis",
+    "kind": "municipality",
+    "municipality": "Florianópolis",
+    "state": "SC",
+    "route": "/nutricionista-online-em-florianopolis",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Florianópolis é a capital de Santa Catarina; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Joinville",
+    "kind": "municipality",
+    "municipality": "Joinville",
+    "state": "SC",
+    "route": "/nutricionista-online-em-joinville",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Joinville fica no norte catarinense; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Blumenau",
+    "kind": "municipality",
+    "municipality": "Blumenau",
+    "state": "SC",
+    "route": "/nutricionista-online-em-blumenau",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Blumenau fica no Vale do Itajaí, em Santa Catarina; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
