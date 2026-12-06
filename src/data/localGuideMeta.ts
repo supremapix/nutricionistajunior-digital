@@ -862,5 +862,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-blumenau",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Blumenau fica no Vale do Itajaí, em Santa Catarina; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "São Paulo",
+    "kind": "municipality",
+    "municipality": "São Paulo",
+    "state": "SP",
+    "route": "/nutricionista-online-em-sao-paulo",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "São Paulo é a capital do estado de São Paulo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Campinas",
+    "kind": "municipality",
+    "municipality": "Campinas",
+    "state": "SP",
+    "route": "/nutricionista-online-em-campinas",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Campinas fica no interior do estado de São Paulo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Santos",
+    "kind": "municipality",
+    "municipality": "Santos",
+    "state": "SP",
+    "route": "/nutricionista-online-em-santos",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Santos fica no litoral do estado de São Paulo; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
