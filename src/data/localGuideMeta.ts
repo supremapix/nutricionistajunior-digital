@@ -889,5 +889,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-santos",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Santos fica no litoral do estado de São Paulo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Porto Alegre",
+    "kind": "municipality",
+    "municipality": "Porto Alegre",
+    "state": "RS",
+    "route": "/nutricionista-online-em-porto-alegre",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Porto Alegre é a capital do Rio Grande do Sul; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Caxias do Sul",
+    "kind": "municipality",
+    "municipality": "Caxias do Sul",
+    "state": "RS",
+    "route": "/nutricionista-online-em-caxias-do-sul",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Caxias do Sul fica na serra gaúcha, no Rio Grande do Sul; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Pelotas",
+    "kind": "municipality",
+    "municipality": "Pelotas",
+    "state": "RS",
+    "route": "/nutricionista-online-em-pelotas",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Pelotas fica no sul do Rio Grande do Sul; esta página apresenta atendimento online, não uma unidade física."
   }
 ];

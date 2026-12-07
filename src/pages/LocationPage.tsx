@@ -2,6 +2,7 @@ import React from 'react';
 import { ParanaOnlineGuide } from '../components/ParanaOnlineGuide';
 import { SantaCatarinaOnlineGuide } from '../components/SantaCatarinaOnlineGuide';
 import { SaoPauloOnlineGuide } from '../components/SaoPauloOnlineGuide';
+import { RioGrandeDoSulOnlineGuide } from '../components/RioGrandeDoSulOnlineGuide';
 import { LocalCoverage } from '../components/LocalCoverage';
 import { MapPin, ExternalLink, MessageCircle, Clock, Phone, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
@@ -12,7 +13,7 @@ import { trackAnalyticsEvent } from '../types';
 const ATENDIMENTO_FAQ = [
   {
     question: 'O atendimento online funciona para qualquer cidade do Brasil?',
-    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios de São Paulo, Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
+    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
   },
   {
     question: 'Onde é o atendimento presencial?',
@@ -144,6 +145,7 @@ export function LocationPage() {
           <ParanaOnlineGuide />
           <SantaCatarinaOnlineGuide />
           <SaoPauloOnlineGuide />
+          <RioGrandeDoSulOnlineGuide />
           <LocalCoverage />
         </div>
       </section>
