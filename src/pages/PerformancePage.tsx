@@ -2,16 +2,37 @@ import React from 'react';
 import { Zap, MessageCircle, CheckCircle2 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { SeoHead } from '../components/SeoHead';
+import { FaqSection } from '../components/FaqSection';
 import { HeroVideoBg } from '../components/HeroVideoBg';
 import { trackAnalyticsEvent } from '../types';
+
+const PERFORMANCE_FAQ = [
+  {
+    question: 'O que muda no acompanhamento nutricional para performance?',
+    answer: 'A atenção se volta para a crononutrição — o timing de carboidratos antes, durante e depois do treino —, hidratação adequada e manutenção do rendimento sob estresse físico elevado.'
+  },
+  {
+    question: 'Preciso ser atleta profissional para buscar performance?',
+    answer: 'Não. O acompanhamento atende atletas amadores e praticantes de corrida, CrossFit, ciclismo, musculação e jiu-jitsu que querem mais energia, recuperação e constância nos treinos.'
+  },
+  {
+    question: 'A suplementação faz parte do acompanhamento?',
+    answer: 'Quando faz sentido, sim: Junior Coelho orienta sobre a necessidade de suplementos considerando alimentação, exames, rotina e objetivos. Suplemento não substitui refeição nem é indicado sem avaliação.'
+  },
+  {
+    question: 'O atendimento para performance pode ser online?',
+    answer: 'Sim, para todo o Brasil por videochamada. O presencial é em Curitiba, no bairro Xaxim. Agendamento pelo WhatsApp (41) 99789-9045.'
+  },
+];
 
 export function PerformancePage() {
   return (
     <>
       <SeoHead 
-        title="Nutrição e Performance Esportiva"
-        description="Otimização de energia e desempenho físico para atletas amadores e esportistas com o Nutricionista Junior Coelho."
+        title="Nutricionista Esportivo: Nutrição e Performance em Curitiba e Online"
+        description="Nutrição para performance esportiva com Junior Coelho (CRN 8-13752): corrida, CrossFit, ciclismo, musculação e jiu-jitsu. Presencial em Curitiba e online para todo o Brasil."
         path="/performance"
+        faqItems={PERFORMANCE_FAQ}
       />
 
       <section className="relative overflow-hidden py-16 sm:py-24 bg-[#050914]">
@@ -71,6 +92,8 @@ export function PerformancePage() {
               </span>
             </div>
           </div>
+
+          <FaqSection title="Perguntas frequentes sobre nutrição e performance esportiva" items={PERFORMANCE_FAQ} />
 
         </div>
       </section>

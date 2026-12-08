@@ -2,9 +2,29 @@ import React from 'react';
 import { MessageCircle, Phone, Mail, MapPin, Clock, Send, ShieldCheck, Globe } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { SeoHead } from '../components/SeoHead';
+import { FaqSection } from '../components/FaqSection';
 import { HeroVideoBg } from '../components/HeroVideoBg';
 import { trackAnalyticsEvent } from '../types';
 import { buildContactWhatsAppUrl } from '../utils/contact';
+
+const CONTATO_FAQ = [
+  {
+    question: 'Qual é o WhatsApp do Nutricionista Junior Coelho?',
+    answer: 'O WhatsApp é (41) 99789-9045. É o canal direto para tirar dúvidas e agendar a consulta presencial em Curitiba ou online para qualquer cidade do Brasil.'
+  },
+  {
+    question: 'Qual é o horário de atendimento?',
+    answer: 'De segunda a sexta-feira, das 07:00 às 09:30 e das 15:00 às 18:00. A disponibilidade de agenda é confirmada na conversa pelo WhatsApp.'
+  },
+  {
+    question: 'Posso agendar consulta online morando fora de Curitiba?',
+    answer: 'Sim. A consulta online por videochamada atende todo o Brasil. O atendimento presencial acontece em Curitiba, no bairro Xaxim; confirme o endereço antes de se deslocar.'
+  },
+  {
+    question: 'Preciso enviar exames ou dados de saúde pelo site?',
+    answer: 'Não. Não envie exames nem histórico de saúde pelo formulário público. Combine um canal reservado com Junior Coelho para compartilhar informações clínicas.'
+  },
+];
 
 export function ContactPage() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -18,9 +38,10 @@ export function ContactPage() {
   return (
     <>
       <SeoHead 
-        title="Contato e Agendamento de Consulta Nutricional"
-        description="Fale diretamente com o Nutricionista Junior Coelho via WhatsApp, e-mail ou telefone. Agendamentos presenciais e online."
+        title="Contato e Agendamento de Consulta Nutricional em Curitiba e Online"
+        description="Fale com o Nutricionista Junior Coelho (CRN 8-13752) pelo WhatsApp (41) 99789-9045 ou e-mail. Agendamento presencial em Curitiba e online para todo o Brasil."
         path="/contato"
+        faqItems={CONTATO_FAQ}
       />
 
       <section className="relative overflow-hidden py-16 sm:py-24 bg-[#050914]">
@@ -155,6 +176,8 @@ export function ContactPage() {
             </form>
 
           </div>
+
+          <FaqSection title="Perguntas frequentes sobre contato e agendamento" items={CONTATO_FAQ} />
 
         </div>
       </section>

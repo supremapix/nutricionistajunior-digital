@@ -11,16 +11,37 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { SeoHead } from '../components/SeoHead';
+import { FaqSection } from '../components/FaqSection';
 import { HeroVideoBg } from '../components/HeroVideoBg';
 import { trackAnalyticsEvent } from '../types';
+
+const EMAGRECIMENTO_FAQ = [
+  {
+    question: 'Como um nutricionista ajuda no emagrecimento?',
+    answer: 'O acompanhamento analisa hábitos atuais, histórico de saúde, atividade física e preferências alimentares para montar uma estratégia de redução de gordura corporal sustentável, preservando a massa magra e sem restrições extremas.'
+  },
+  {
+    question: 'Preciso cortar carboidratos para emagrecer?',
+    answer: 'Não necessariamente. O emagrecimento depende do déficit calórico global ao longo do dia, e não do banimento de carboidratos específicos, que são ajustados com equilíbrio no plano individualizado.'
+  },
+  {
+    question: 'O acompanhamento para emagrecimento pode ser online?',
+    answer: 'Sim. A consulta online atende todo o Brasil por videochamada; o presencial é em Curitiba, no bairro Xaxim. A adequação da modalidade é confirmada antes de agendar.'
+  },
+  {
+    question: 'Em quanto tempo vou emagrecer?',
+    answer: 'Não há prazo fixo nem promessa de resultado em período determinado. O ritmo depende da rotina, da saúde e da constância de cada pessoa, e é acompanhado nos retornos.'
+  },
+];
 
 export function WeightLossPage() {
   return (
     <>
       <SeoHead 
-        title="Nutricionista para Emagrecimento em Curitiba"
-        description="Acompanhamento nutricional para emagrecimento sustentável com Junior Coelho. Déficit calórico individualizado sem dietas extremamente restritivas."
+        title="Nutricionista para Emagrecimento em Curitiba e Online"
+        description="Nutricionista para emagrecimento sustentável em Curitiba e online para todo o Brasil: Junior Coelho (CRN 8-13752), déficit calórico individualizado sem dietas extremas."
         path="/emagrecimento"
+        faqItems={EMAGRECIMENTO_FAQ}
       />
 
       <section className="relative overflow-hidden py-16 sm:py-24 bg-[#050914]">
@@ -139,6 +160,8 @@ export function WeightLossPage() {
               </span>
             </div>
           </div>
+
+          <FaqSection title="Perguntas frequentes sobre nutricionista para emagrecimento" items={EMAGRECIMENTO_FAQ} />
 
         </div>
       </section>

@@ -2,16 +2,37 @@ import React from 'react';
 import { Clock, MessageCircle, CheckCircle2, FileText, Calendar, Smartphone } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { SeoHead } from '../components/SeoHead';
+import { FaqSection } from '../components/FaqSection';
 import { HeroVideoBg } from '../components/HeroVideoBg';
 import { trackAnalyticsEvent } from '../types';
+
+const COMO_FUNCIONA_FAQ = [
+  {
+    question: 'Como funciona a primeira consulta nutricional?',
+    answer: 'Na primeira consulta, Junior Coelho faz uma anamnese detalhada da sua rotina, horários, histórico de exames, digestão, treinos e preferências alimentares. A partir dessa avaliação, elabora o plano alimentar individualizado.'
+  },
+  {
+    question: 'A consulta nutricional pode ser online?',
+    answer: 'Sim. A consulta online por videochamada atende todo o Brasil, com o mesmo passo a passo da presencial. O atendimento presencial é em Curitiba, no bairro Xaxim.'
+  },
+  {
+    question: 'O que devo separar para a primeira consulta?',
+    answer: 'Anotações sobre sua rotina alimentar habitual e, se tiver, exames recentes para discussão conjunta. Escolha um ambiente tranquilo e reservado para a videochamada.'
+  },
+  {
+    question: 'Como são os retornos do acompanhamento?',
+    answer: 'Os retornos são combinados conforme a necessidade e a evolução de cada pessoa, com canal direto pelo WhatsApp (41) 99789-9045 para dúvidas e ajustes do plano.'
+  },
+];
 
 export function HowItWorksPage() {
   return (
     <>
       <SeoHead 
-        title="Como Funciona a Consulta Nutricional"
-        description="Entenda o passo a passo de como funciona a consulta e o acompanhamento nutricional com o Nutricionista Junior Coelho."
+        title="Como Funciona a Consulta Nutricional Online e em Curitiba"
+        description="Passo a passo da consulta nutricional com Junior Coelho (CRN 8-13752): agendamento, anamnese, plano alimentar individualizado e retornos. Online no Brasil e presencial em Curitiba."
         path="/como-funciona"
+        faqItems={COMO_FUNCIONA_FAQ}
       />
 
       <section className="relative overflow-hidden py-16 sm:py-24 bg-[#050914]">
@@ -83,6 +104,8 @@ export function HowItWorksPage() {
               </span>
             </div>
           </div>
+
+          <FaqSection title="Perguntas frequentes sobre como funciona a consulta nutricional" items={COMO_FUNCIONA_FAQ} />
 
         </div>
       </section>

@@ -15,17 +15,38 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { SeoHead } from '../components/SeoHead';
+import { FaqSection } from '../components/FaqSection';
 import { AioEntityBlock } from '../components/AioEntityBlock';
 import { HeroVideoBg } from '../components/HeroVideoBg';
 import { trackAnalyticsEvent } from '../types';
+
+const SOBRE_FAQ = [
+  {
+    question: 'Quem é o Nutricionista Junior Coelho?',
+    answer: 'Junior Coelho é nutricionista inscrito no CRN 8-13752, com atendimento presencial em Curitiba, no bairro Xaxim, e consulta online por videochamada para todo o Brasil. A atuação é voltada a emagrecimento, hipertrofia, performance esportiva e qualidade de vida.'
+  },
+  {
+    question: 'Qual é a formação de Junior Coelho?',
+    answer: 'Bacharelado em Nutrição pela Universidade Brasil (2016), pós-graduação em Nutrição e Fisiologia Aplicadas ao Exercício e pós-graduação em Coach Bodybuilding pela FAESI / La Verità, além de projeto de aperfeiçoamento em nutrição com Renato Cariani e Júlio Balestrin.'
+  },
+  {
+    question: 'Junior Coelho tem vivência no esporte?',
+    answer: 'Sim. Ele é ex-atleta de fisiculturismo e atual competidor de jiu-jitsu, e já atuou como palestrante na Athletica Nutrition sobre nutrição e suplementação esportiva.'
+  },
+  {
+    question: 'Como falo com o Nutricionista Junior Coelho?',
+    answer: 'Pelo WhatsApp (41) 99789-9045 ou pelo e-mail nutricionistajuniorcoelho@gmail.com, de segunda a sexta-feira, das 07:00 às 09:30 e das 15:00 às 18:00.'
+  },
+];
 
 export function AboutPage() {
   return (
     <>
       <SeoHead 
-        title="Sobre o Nutricionista Junior Coelho (CRN 8-13752)"
-        description="Conheça a trajetória, formação acadêmica, vivência no esporte e experiência profissional do Nutricionista Junior Coelho em Curitiba."
+        title="Sobre o Nutricionista Junior Coelho (CRN 8-13752) em Curitiba"
+        description="Conheça a trajetória, formação acadêmica, vivência no esporte e experiência do Nutricionista Junior Coelho (CRN 8-13752): presencial em Curitiba e online para todo o Brasil."
         path="/sobre"
+        faqItems={SOBRE_FAQ}
       />
 
       <section className="relative overflow-hidden py-16 sm:py-24 bg-[#050914]">
@@ -250,6 +271,8 @@ export function AboutPage() {
 
           {/* SÍNTESE CITÁVEL PARA LLMS */}
           <AioEntityBlock />
+
+          <FaqSection title="Perguntas frequentes sobre o Nutricionista Junior Coelho" items={SOBRE_FAQ} />
 
         </div>
       </section>
