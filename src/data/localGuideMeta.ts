@@ -916,5 +916,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-pelotas",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Pelotas fica no sul do Rio Grande do Sul; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Rio de Janeiro",
+    "kind": "municipality",
+    "municipality": "Rio de Janeiro",
+    "state": "RJ",
+    "route": "/nutricionista-online-em-rio-de-janeiro",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Rio de Janeiro é a capital do estado do Rio de Janeiro; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Niterói",
+    "kind": "municipality",
+    "municipality": "Niterói",
+    "state": "RJ",
+    "route": "/nutricionista-online-em-niteroi",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Niterói fica na Região Metropolitana do Rio de Janeiro, do outro lado da Baía de Guanabara em relação à capital; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Duque de Caxias",
+    "kind": "municipality",
+    "municipality": "Duque de Caxias",
+    "state": "RJ",
+    "route": "/nutricionista-online-em-duque-de-caxias",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Duque de Caxias fica na Baixada Fluminense, na Região Metropolitana do Rio de Janeiro; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
