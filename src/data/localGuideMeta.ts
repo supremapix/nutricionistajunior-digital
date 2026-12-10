@@ -943,5 +943,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-duque-de-caxias",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Duque de Caxias fica na Baixada Fluminense, na Região Metropolitana do Rio de Janeiro; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Belo Horizonte",
+    "kind": "municipality",
+    "municipality": "Belo Horizonte",
+    "state": "MG",
+    "route": "/nutricionista-online-em-belo-horizonte",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Belo Horizonte é a capital do estado de Minas Gerais; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Uberlândia",
+    "kind": "municipality",
+    "municipality": "Uberlândia",
+    "state": "MG",
+    "route": "/nutricionista-online-em-uberlandia",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Uberlândia fica no Triângulo Mineiro, em Minas Gerais; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Contagem",
+    "kind": "municipality",
+    "municipality": "Contagem",
+    "state": "MG",
+    "route": "/nutricionista-online-em-contagem",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Contagem fica na Região Metropolitana de Belo Horizonte, em Minas Gerais; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
