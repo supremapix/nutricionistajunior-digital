@@ -5,6 +5,7 @@ import { SaoPauloOnlineGuide } from '../components/SaoPauloOnlineGuide';
 import { RioGrandeDoSulOnlineGuide } from '../components/RioGrandeDoSulOnlineGuide';
 import { RioDeJaneiroOnlineGuide } from '../components/RioDeJaneiroOnlineGuide';
 import { MinasGeraisOnlineGuide } from '../components/MinasGeraisOnlineGuide';
+import { EspiritoSantoOnlineGuide } from '../components/EspiritoSantoOnlineGuide';
 import { LocalCoverage } from '../components/LocalCoverage';
 import { MapPin, ExternalLink, MessageCircle, Clock, Phone, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
@@ -15,7 +16,7 @@ import { trackAnalyticsEvent } from '../types';
 const ATENDIMENTO_FAQ = [
   {
     question: 'O atendimento online funciona para qualquer cidade do Brasil?',
-    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
+    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios do Espírito Santo, de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
   },
   {
     question: 'Onde é o atendimento presencial?',
@@ -150,6 +151,7 @@ export function LocationPage() {
           <RioGrandeDoSulOnlineGuide />
           <RioDeJaneiroOnlineGuide />
           <MinasGeraisOnlineGuide />
+          <EspiritoSantoOnlineGuide />
           <LocalCoverage />
         </div>
       </section>

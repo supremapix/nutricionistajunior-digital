@@ -970,5 +970,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-contagem",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Contagem fica na Região Metropolitana de Belo Horizonte, em Minas Gerais; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Vitória",
+    "kind": "municipality",
+    "municipality": "Vitória",
+    "state": "ES",
+    "route": "/nutricionista-online-em-vitoria",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Vitória é a capital do estado do Espírito Santo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Vila Velha",
+    "kind": "municipality",
+    "municipality": "Vila Velha",
+    "state": "ES",
+    "route": "/nutricionista-online-em-vila-velha",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Vila Velha fica na Região Metropolitana da Grande Vitória, no Espírito Santo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Serra",
+    "kind": "municipality",
+    "municipality": "Serra",
+    "state": "ES",
+    "route": "/nutricionista-online-em-serra",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Serra fica na Região Metropolitana da Grande Vitória, no Espírito Santo; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
