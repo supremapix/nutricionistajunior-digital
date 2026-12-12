@@ -997,5 +997,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-serra",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Serra fica na Região Metropolitana da Grande Vitória, no Espírito Santo; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Salvador",
+    "kind": "municipality",
+    "municipality": "Salvador",
+    "state": "BA",
+    "route": "/nutricionista-online-em-salvador",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Salvador é a capital do estado da Bahia; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Feira de Santana",
+    "kind": "municipality",
+    "municipality": "Feira de Santana",
+    "state": "BA",
+    "route": "/nutricionista-online-em-feira-de-santana",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Feira de Santana fica no interior da Bahia, a cerca de 100 km de Salvador; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Vitória da Conquista",
+    "kind": "municipality",
+    "municipality": "Vitória da Conquista",
+    "state": "BA",
+    "route": "/nutricionista-online-em-vitoria-da-conquista",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Vitória da Conquista fica no sudoeste da Bahia; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
