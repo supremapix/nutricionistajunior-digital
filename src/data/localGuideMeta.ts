@@ -1024,5 +1024,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-vitoria-da-conquista",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Vitória da Conquista fica no sudoeste da Bahia; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Recife",
+    "kind": "municipality",
+    "municipality": "Recife",
+    "state": "PE",
+    "route": "/nutricionista-online-em-recife",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Recife é a capital do estado de Pernambuco; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Jaboatão dos Guararapes",
+    "kind": "municipality",
+    "municipality": "Jaboatão dos Guararapes",
+    "state": "PE",
+    "route": "/nutricionista-online-em-jaboatao-dos-guararapes",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Jaboatão dos Guararapes fica na Região Metropolitana do Recife, em Pernambuco; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Olinda",
+    "kind": "municipality",
+    "municipality": "Olinda",
+    "state": "PE",
+    "route": "/nutricionista-online-em-olinda",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Olinda fica na Região Metropolitana do Recife, em Pernambuco; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
