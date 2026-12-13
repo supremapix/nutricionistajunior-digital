@@ -152,13 +152,13 @@ export function Header({ currentPath, onNavigate, highContrast = false, setHighC
         {/* LOGO OFICIAL JR.COELHO */}
         <a
           href={'/'} onClick={(event) => { if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) { event.preventDefault(); handleNavClick('/'); } }}
-          className="flex items-center cursor-pointer group focus:outline-none"
+          className="flex items-center shrink-0 cursor-pointer group focus:outline-none"
           aria-label="Nutricionista Junior Coelho - Início"
         >
           <img
             src={SITE_CONFIG.images.logo}
             alt="Logo Nutricionista Junior Coelho"
-            className="h-14 sm:h-18 md:h-20 lg:h-24 max-h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            className="h-14 sm:h-16 md:h-20 lg:h-24 w-40 sm:w-48 md:w-56 lg:w-64 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105"
           />
         </a>
 
