@@ -1051,5 +1051,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-olinda",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Olinda fica na Região Metropolitana do Recife, em Pernambuco; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Fortaleza",
+    "kind": "municipality",
+    "municipality": "Fortaleza",
+    "state": "CE",
+    "route": "/nutricionista-online-em-fortaleza",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Fortaleza é a capital do estado do Ceará; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Caucaia",
+    "kind": "municipality",
+    "municipality": "Caucaia",
+    "state": "CE",
+    "route": "/nutricionista-online-em-caucaia",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Caucaia fica na Região Metropolitana de Fortaleza, no Ceará; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Juazeiro do Norte",
+    "kind": "municipality",
+    "municipality": "Juazeiro do Norte",
+    "state": "CE",
+    "route": "/nutricionista-online-em-juazeiro-do-norte",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Juazeiro do Norte fica na região do Cariri, no sul do Ceará; esta página apresenta atendimento online, não uma unidade física."
   }
 ];

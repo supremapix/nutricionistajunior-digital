@@ -44,10 +44,10 @@ for (const route of [...routes, '/404']) {
   console.log(`Rendered ${route}`);
 }
 // Keep sitemap synchronized with actual canonical pages, without invented update dates.
-// LASTMOD is set only for routes with a real content edit, dated by that edit (2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13).
+// LASTMOD is set only for routes with a real content edit, dated by that edit (2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14).
 const LASTMOD = {
   '/': '2026-12-05',
-  '/atendimento': '2026-12-13',
+  '/atendimento': '2026-12-14',
   '/nutricionista-online-em-florianopolis': '2026-12-05',
   '/nutricionista-online-em-joinville': '2026-12-05',
   '/nutricionista-online-em-blumenau': '2026-12-05',
@@ -77,6 +77,9 @@ const LASTMOD = {
   '/nutricionista-online-em-recife': '2026-12-13',
   '/nutricionista-online-em-jaboatao-dos-guararapes': '2026-12-13',
   '/nutricionista-online-em-olinda': '2026-12-13',
+  '/nutricionista-online-em-fortaleza': '2026-12-14',
+  '/nutricionista-online-em-caucaia': '2026-12-14',
+  '/nutricionista-online-em-juazeiro-do-norte': '2026-12-14',
 };
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(route => `  <url><loc>${origin}${route}</loc>${LASTMOD[route] ? `<lastmod>${LASTMOD[route]}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap);
