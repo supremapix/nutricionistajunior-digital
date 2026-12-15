@@ -1078,5 +1078,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-juazeiro-do-norte",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Juazeiro do Norte fica na região do Cariri, no sul do Ceará; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Natal",
+    "kind": "municipality",
+    "municipality": "Natal",
+    "state": "RN",
+    "route": "/nutricionista-online-em-natal",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Natal é a capital do estado do Rio Grande do Norte; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Mossoró",
+    "kind": "municipality",
+    "municipality": "Mossoró",
+    "state": "RN",
+    "route": "/nutricionista-online-em-mossoro",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Mossoró fica na região Oeste Potiguar, no Rio Grande do Norte; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Parnamirim",
+    "kind": "municipality",
+    "municipality": "Parnamirim",
+    "state": "RN",
+    "route": "/nutricionista-online-em-parnamirim",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Parnamirim fica na Região Metropolitana de Natal, no Rio Grande do Norte; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
