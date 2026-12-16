@@ -1105,5 +1105,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-parnamirim",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Parnamirim fica na Região Metropolitana de Natal, no Rio Grande do Norte; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "João Pessoa",
+    "kind": "municipality",
+    "municipality": "João Pessoa",
+    "state": "PB",
+    "route": "/nutricionista-online-em-joao-pessoa",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "João Pessoa é a capital do estado da Paraíba; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Campina Grande",
+    "kind": "municipality",
+    "municipality": "Campina Grande",
+    "state": "PB",
+    "route": "/nutricionista-online-em-campina-grande",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Campina Grande fica no Agreste Paraibano, na Paraíba, e é um centro regional de serviços e ensino; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Santa Rita",
+    "kind": "municipality",
+    "municipality": "Santa Rita",
+    "state": "PB",
+    "route": "/nutricionista-online-em-santa-rita",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Santa Rita fica na Região Metropolitana de João Pessoa, na Paraíba; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
