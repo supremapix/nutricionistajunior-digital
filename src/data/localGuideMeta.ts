@@ -1132,5 +1132,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-santa-rita",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Santa Rita fica na Região Metropolitana de João Pessoa, na Paraíba; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Maceió",
+    "kind": "municipality",
+    "municipality": "Maceió",
+    "state": "AL",
+    "route": "/nutricionista-online-em-maceio",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Maceió é a capital do estado de Alagoas; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Arapiraca",
+    "kind": "municipality",
+    "municipality": "Arapiraca",
+    "state": "AL",
+    "route": "/nutricionista-online-em-arapiraca",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Arapiraca fica no Agreste Alagoano, em Alagoas, e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Rio Largo",
+    "kind": "municipality",
+    "municipality": "Rio Largo",
+    "state": "AL",
+    "route": "/nutricionista-online-em-rio-largo",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Rio Largo fica na Região Metropolitana de Maceió, em Alagoas; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
