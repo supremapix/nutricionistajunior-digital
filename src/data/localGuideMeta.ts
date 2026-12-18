@@ -1159,5 +1159,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-rio-largo",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Rio Largo fica na Região Metropolitana de Maceió, em Alagoas; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Aracaju",
+    "kind": "municipality",
+    "municipality": "Aracaju",
+    "state": "SE",
+    "route": "/nutricionista-online-em-aracaju",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Aracaju é a capital do estado de Sergipe; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Nossa Senhora do Socorro",
+    "kind": "municipality",
+    "municipality": "Nossa Senhora do Socorro",
+    "state": "SE",
+    "route": "/nutricionista-online-em-nossa-senhora-do-socorro",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Nossa Senhora do Socorro fica na Região Metropolitana de Aracaju, em Sergipe; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Lagarto",
+    "kind": "municipality",
+    "municipality": "Lagarto",
+    "state": "SE",
+    "route": "/nutricionista-online-em-lagarto",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Lagarto fica no centro-sul de Sergipe e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
