@@ -1186,5 +1186,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-lagarto",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Lagarto fica no centro-sul de Sergipe e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Teresina",
+    "kind": "municipality",
+    "municipality": "Teresina",
+    "state": "PI",
+    "route": "/nutricionista-online-em-teresina",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Teresina é a capital do estado do Piauí; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Parnaíba",
+    "kind": "municipality",
+    "municipality": "Parnaíba",
+    "state": "PI",
+    "route": "/nutricionista-online-em-parnaiba",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Parnaíba fica no litoral do Piauí, na região do Delta do Parnaíba; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Picos",
+    "kind": "municipality",
+    "municipality": "Picos",
+    "state": "PI",
+    "route": "/nutricionista-online-em-picos",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Picos fica no centro-sul do Piauí e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
   }
 ];

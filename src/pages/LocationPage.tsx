@@ -13,6 +13,7 @@ import { RioGrandeDoNorteOnlineGuide } from '../components/RioGrandeDoNorteOnlin
 import { ParaibaOnlineGuide } from '../components/ParaibaOnlineGuide';
 import { AlagoasOnlineGuide } from '../components/AlagoasOnlineGuide';
 import { SergipeOnlineGuide } from '../components/SergipeOnlineGuide';
+import { PiauiOnlineGuide } from '../components/PiauiOnlineGuide';
 import { LocalCoverage } from '../components/LocalCoverage';
 import { MapPin, ExternalLink, MessageCircle, Clock, Phone, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
@@ -23,7 +24,7 @@ import { trackAnalyticsEvent } from '../types';
 const ATENDIMENTO_FAQ = [
   {
     question: 'O atendimento online funciona para qualquer cidade do Brasil?',
-    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios de Sergipe, de Alagoas, da Paraíba, do Rio Grande do Norte, do Ceará, de Pernambuco, da Bahia, do Espírito Santo, de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
+    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios do Piauí, de Sergipe, de Alagoas, da Paraíba, do Rio Grande do Norte, do Ceará, de Pernambuco, da Bahia, do Espírito Santo, de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
   },
   {
     question: 'Onde é o atendimento presencial?',
@@ -166,6 +167,7 @@ export function LocationPage() {
           <ParaibaOnlineGuide />
           <AlagoasOnlineGuide />
           <SergipeOnlineGuide />
+          <PiauiOnlineGuide />
           <LocalCoverage />
         </div>
       </section>
