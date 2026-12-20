@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { PageInsight } from './components/PageInsight';
+import { VideoConsultNotice } from './components/VideoConsultNotice';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { FloatingActions } from './components/FloatingActions';
@@ -133,6 +134,7 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
         <main className="flex-1">
           <LinksPage onNavigate={handleNavigate} />
           <PageInsight path={currentPath} />
+          <VideoConsultNotice />
         </main>
       </div>
     );
@@ -147,6 +149,7 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
       <main className="flex-1">
         {renderCurrentView()}
         <PageInsight path={currentPath} />
+        <VideoConsultNotice />
       </main>
 
       {/* FOOTER GLOBAL COM SUPREMA CREDIT E AVISO ÉTICO */}

@@ -59,6 +59,9 @@ for (const url of urls) {
   assert(!schemas.some(schema => schema['@type'] === 'Physician'));
   const practice = schemas.find(schema => schema['@type'] === 'LocalBusiness');
   assert(practice, `${url}: practice entity`);
+  assert(doc.querySelector('#root [data-video-consult]')?.textContent?.includes('videochamada'), `${url}: visible video-call consultation notice`);
+  assert(/videochamada/i.test(doc.querySelector('meta[name="description"]')?.getAttribute('content') || ''), `${url}: meta description mentions videochamada`);
+  assert(schemas.some(schema => schema['@type'] === 'Service' && schema.availableChannel?.name === 'Videochamada'), `${url}: video-call Service schema`);
   assert.equal(practice.openingHoursSpecification.length, 2);
   assert.equal(practice.geo, undefined);
   for (const link of doc.querySelectorAll('a[href^="/"]')) {

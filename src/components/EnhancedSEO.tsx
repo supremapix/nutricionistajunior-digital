@@ -33,6 +33,11 @@ export function EnhancedSEO({
 }: EnhancedSEOProps) {
   const pageTitle = title.includes('Junior Coelho') ? title : `${title} | Nutricionista Junior Coelho (CRN 8-13752)`;
   const currentCanonical = canonicalUrl || `https://www.nutricionistajunior.digital${path || '/'}`;
+  // Toda página informa que a consulta online é feita por videochamada (SEO, GEO e AIO).
+  const longVideoNote = ' Consulta por videochamada para todo o Brasil.';
+  const metaDescription = /videochamada/i.test(description)
+    ? description
+    : `${description.trim()}${description.trim().length + longVideoNote.length <= 170 ? longVideoNote : ' Consulta por videochamada.'}`;
 
   // Structured Data Schema: Person (Entity Junior Coelho)
   const personSchema = {
@@ -124,6 +129,7 @@ export function EnhancedSEO({
     ],
     "areaServed": [
       { "@type": "AdministrativeArea", "name": "Curitiba" },
+      { "@type": "Country", "name": "Brasil", "description": "Consulta online por videochamada" },
       ...SITE_CONFIG.address.priorityNeighborhoods.map(n => ({
         "@type": "Place",
         "name": `Bairro ${n}, Curitiba`
@@ -133,6 +139,30 @@ export function EnhancedSEO({
       "@type": "PropertyValue",
       "propertyID": "CRN",
       "value": SITE_CONFIG.crn
+    },
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": { "@id": "https://www.nutricionistajunior.digital/#consulta-videochamada" }
+    }
+  };
+
+  // Structured Data Schema: Service (consulta online por videochamada)
+  const videoConsultSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.nutricionistajunior.digital/#consulta-videochamada",
+    "name": "Consulta nutricional online por videochamada",
+    "serviceType": "Consulta nutricional online",
+    "description": "Consulta nutricional com Junior Coelho (CRN 8-13752) por videochamada, para pacientes de qualquer cidade do Brasil, com o mesmo passo a passo da consulta presencial. Atendimento presencial em Curitiba, no bairro Xaxim.",
+    "url": "https://www.nutricionistajunior.digital/como-funciona",
+    "provider": { "@id": "https://www.nutricionistajunior.digital/#practice" },
+    "areaServed": { "@type": "Country", "name": "Brasil" },
+    "availableChannel": {
+      "@type": "ServiceChannel",
+      "name": "Videochamada",
+      "description": "Consulta online por videochamada. Disponibilidade e formato confirmados pelo WhatsApp antes do agendamento.",
+      "availableLanguage": "pt-BR",
+      "servicePhone": { "@type": "ContactPoint", "telephone": SITE_CONFIG.phone, "contactType": "agendamento" }
     }
   };
 
@@ -199,7 +229,7 @@ export function EnhancedSEO({
     <Helmet>
       {/* Title & Fundamental Meta Tags */}
       <title>{pageTitle}</title>
-      <meta name="description" content={description} />
+      <meta name="description" content={metaDescription} />
       <link rel="canonical" href={currentCanonical} />
       <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -218,7 +248,7 @@ export function EnhancedSEO({
       {/* Open Graph / Facebook / WhatsApp */}
       <meta property="og:type" content={type} />
       <meta property="og:title" content={pageTitle} />
-      <meta property="og:description" content={description} />
+      <meta property="og:description" content={metaDescription} />
       <meta property="og:url" content={currentCanonical} />
       <meta property="og:site_name" content="Nutricionista Junior Coelho" />
       <meta property="og:locale" content="pt_BR" />
@@ -229,12 +259,13 @@ export function EnhancedSEO({
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={pageTitle} />
-      <meta name="twitter:description" content={description} />
+      <meta name="twitter:description" content={metaDescription} />
       <meta name="twitter:image" content={image} />
 
       {/* JSON-LD Structured Data */}
       <script type="application/ld+json">{JSON.stringify(personSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
+      <script type="application/ld+json">{JSON.stringify(videoConsultSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
       {articleSchema && <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>}
