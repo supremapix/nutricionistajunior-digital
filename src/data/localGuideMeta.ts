@@ -1213,5 +1213,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-picos",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Picos fica no centro-sul do Piauí e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "São Luís",
+    "kind": "municipality",
+    "municipality": "São Luís",
+    "state": "MA",
+    "route": "/nutricionista-online-em-sao-luis",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "São Luís é a capital do estado do Maranhão; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Imperatriz",
+    "kind": "municipality",
+    "municipality": "Imperatriz",
+    "state": "MA",
+    "route": "/nutricionista-online-em-imperatriz",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Imperatriz fica no sudoeste do Maranhão, às margens do rio Tocantins, e é um centro regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "São José de Ribamar",
+    "kind": "municipality",
+    "municipality": "São José de Ribamar",
+    "state": "MA",
+    "route": "/nutricionista-online-em-sao-jose-de-ribamar",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "São José de Ribamar fica na região metropolitana de São Luís, no Maranhão; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
