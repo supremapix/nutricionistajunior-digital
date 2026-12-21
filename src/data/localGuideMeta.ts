@@ -1240,5 +1240,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-sao-jose-de-ribamar",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "São José de Ribamar fica na região metropolitana de São Luís, no Maranhão; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Palmas",
+    "kind": "municipality",
+    "municipality": "Palmas",
+    "state": "TO",
+    "route": "/nutricionista-online-em-palmas",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Palmas é a capital do estado do Tocantins, cidade planejada às margens do Lago de Palmas; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Araguaína",
+    "kind": "municipality",
+    "municipality": "Araguaína",
+    "state": "TO",
+    "route": "/nutricionista-online-em-araguaina",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Araguaína fica no norte do Tocantins, entroncamento rodoviário e centro regional de comércio, serviços e pecuária; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Gurupi",
+    "kind": "municipality",
+    "municipality": "Gurupi",
+    "state": "TO",
+    "route": "/nutricionista-online-em-gurupi",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Gurupi fica no sul do Tocantins, às margens da BR-153, e é um polo regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
