@@ -1267,5 +1267,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-gurupi",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Gurupi fica no sul do Tocantins, às margens da BR-153, e é um polo regional de comércio e serviços; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Belém",
+    "kind": "municipality",
+    "municipality": "Belém",
+    "state": "PA",
+    "route": "/nutricionista-online-em-belem",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Belém é a capital do estado do Pará, na região amazônica, de clima quente e úmido e chuvas frequentes; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Ananindeua",
+    "kind": "municipality",
+    "municipality": "Ananindeua",
+    "state": "PA",
+    "route": "/nutricionista-online-em-ananindeua",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Ananindeua fica na região metropolitana de Belém, no Pará, com deslocamentos diários para a capital; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Santarém",
+    "kind": "municipality",
+    "municipality": "Santarém",
+    "state": "PA",
+    "route": "/nutricionista-online-em-santarem",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Santarém fica no oeste do Pará, no encontro dos rios Tapajós e Amazonas, próximo a Alter do Chão, e é um polo regional; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
