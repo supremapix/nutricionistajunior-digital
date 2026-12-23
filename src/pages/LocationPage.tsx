@@ -17,6 +17,7 @@ import { PiauiOnlineGuide } from '../components/PiauiOnlineGuide';
 import { MaranhaoOnlineGuide } from '../components/MaranhaoOnlineGuide';
 import { TocantinsOnlineGuide } from '../components/TocantinsOnlineGuide';
 import { ParaOnlineGuide } from '../components/ParaOnlineGuide';
+import { AmazonasOnlineGuide } from '../components/AmazonasOnlineGuide';
 import { LocalCoverage } from '../components/LocalCoverage';
 import { MapPin, ExternalLink, MessageCircle, Clock, Phone, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
@@ -27,7 +28,7 @@ import { trackAnalyticsEvent } from '../types';
 const ATENDIMENTO_FAQ = [
   {
     question: 'O atendimento online funciona para qualquer cidade do Brasil?',
-    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios do Pará, do Tocantins, do Maranhão, do Piauí, de Sergipe, de Alagoas, da Paraíba, do Rio Grande do Norte, do Ceará, de Pernambuco, da Bahia, do Espírito Santo, de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
+    answer: 'Sim. A consulta online por videochamada atende qualquer cidade do Brasil, incluindo os municípios do Amazonas, do Pará, do Tocantins, do Maranhão, do Piauí, de Sergipe, de Alagoas, da Paraíba, do Rio Grande do Norte, do Ceará, de Pernambuco, da Bahia, do Espírito Santo, de Minas Gerais, do Rio de Janeiro, do Rio Grande do Sul, de São Paulo, de Santa Catarina e do Paraná listados nesta página. Confirme o formato, a plataforma e a disponibilidade antes de agendar.'
   },
   {
     question: 'Onde é o atendimento presencial?',
@@ -174,6 +175,7 @@ export function LocationPage() {
           <MaranhaoOnlineGuide />
           <TocantinsOnlineGuide />
           <ParaOnlineGuide />
+          <AmazonasOnlineGuide />
           <LocalCoverage />
         </div>
       </section>

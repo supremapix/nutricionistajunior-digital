@@ -1294,5 +1294,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-santarem",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Santarém fica no oeste do Pará, no encontro dos rios Tapajós e Amazonas, próximo a Alter do Chão, e é um polo regional; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Manaus",
+    "kind": "municipality",
+    "municipality": "Manaus",
+    "state": "AM",
+    "route": "/nutricionista-online-em-manaus",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Manaus é a capital do estado do Amazonas, de clima quente e úmido, chuvas frequentes e polo industrial da Zona Franca, com deslocamentos longos entre as zonas da cidade; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Parintins",
+    "kind": "municipality",
+    "municipality": "Parintins",
+    "state": "AM",
+    "route": "/nutricionista-online-em-parintins",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Parintins fica em uma ilha no rio Amazonas, no estado do Amazonas, com acesso por barco ou avião e conhecida pelo Festival Folclórico do Boi-Bumbá; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Itacoatiara",
+    "kind": "municipality",
+    "municipality": "Itacoatiara",
+    "state": "AM",
+    "route": "/nutricionista-online-em-itacoatiara",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Itacoatiara é uma cidade portuária às margens do rio Amazonas, no estado do Amazonas, polo regional ligado a Manaus pela rodovia AM-010; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
