@@ -1321,5 +1321,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-itacoatiara",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Itacoatiara é uma cidade portuária às margens do rio Amazonas, no estado do Amazonas, polo regional ligado a Manaus pela rodovia AM-010; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Porto Velho",
+    "kind": "municipality",
+    "municipality": "Porto Velho",
+    "state": "RO",
+    "route": "/nutricionista-online-em-porto-velho",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Porto Velho é a capital do estado de Rondônia, às margens do rio Madeira, de clima quente e úmido amazônico, cortada pela rodovia BR-364; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Ji-Paraná",
+    "kind": "municipality",
+    "municipality": "Ji-Paraná",
+    "state": "RO",
+    "route": "/nutricionista-online-em-ji-parana",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Ji-Paraná fica no centro do estado de Rondônia, cortada pelo rio Ji-Paraná, também chamado de rio Machado, e é um polo regional; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Ariquemes",
+    "kind": "municipality",
+    "municipality": "Ariquemes",
+    "state": "RO",
+    "route": "/nutricionista-online-em-ariquemes",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Ariquemes é uma cidade do vale do Jamari, no estado de Rondônia, polo regional do interior ligado a Porto Velho pela rodovia BR-364; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
