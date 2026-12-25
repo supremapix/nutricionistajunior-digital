@@ -1348,5 +1348,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-ariquemes",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Ariquemes é uma cidade do vale do Jamari, no estado de Rondônia, polo regional do interior ligado a Porto Velho pela rodovia BR-364; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Rio Branco",
+    "kind": "municipality",
+    "municipality": "Rio Branco",
+    "state": "AC",
+    "route": "/nutricionista-online-em-rio-branco",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Rio Branco é a capital do estado do Acre, às margens do rio Acre, de clima quente e úmido amazônico, ligada ao restante do país pela rodovia BR-364; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Cruzeiro do Sul",
+    "kind": "municipality",
+    "municipality": "Cruzeiro do Sul",
+    "state": "AC",
+    "route": "/nutricionista-online-em-cruzeiro-do-sul",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Cruzeiro do Sul fica no oeste do estado do Acre, no vale do Juruá, às margens do rio Juruá, e é um polo regional da região; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Sena Madureira",
+    "kind": "municipality",
+    "municipality": "Sena Madureira",
+    "state": "AC",
+    "route": "/nutricionista-online-em-sena-madureira",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Sena Madureira é uma cidade do interior do estado do Acre, às margens do rio Iaco, cortada pela rodovia BR-364, polo regional da sua região; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
