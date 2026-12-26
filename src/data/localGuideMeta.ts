@@ -1375,5 +1375,32 @@ export const LOCAL_GUIDE_META = [
     "route": "/nutricionista-online-em-sena-madureira",
     "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
     "geographyNote": "Sena Madureira é uma cidade do interior do estado do Acre, às margens do rio Iaco, cortada pela rodovia BR-364, polo regional da sua região; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Macapá",
+    "kind": "municipality",
+    "municipality": "Macapá",
+    "state": "AP",
+    "route": "/nutricionista-online-em-macapa",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Macapá é a capital do estado do Amapá, cortada pela linha do Equador e banhada pelo rio Amazonas, de clima equatorial quente e úmido; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Santana",
+    "kind": "municipality",
+    "municipality": "Santana",
+    "state": "AP",
+    "route": "/nutricionista-online-em-santana",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Santana é uma cidade do estado do Amapá, vizinha a Macapá, conhecida pela sua área portuária às margens do rio Amazonas; esta página apresenta atendimento online, não uma unidade física."
+  },
+  {
+    "name": "Laranjal do Jari",
+    "kind": "municipality",
+    "municipality": "Laranjal do Jari",
+    "state": "AP",
+    "route": "/nutricionista-online-em-laranjal-do-jari",
+    "source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "geographyNote": "Laranjal do Jari é uma cidade do interior do estado do Amapá, às margens do rio Jari; esta página apresenta atendimento online, não uma unidade física."
   }
 ];
